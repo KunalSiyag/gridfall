@@ -2,11 +2,11 @@
 # Exact pins; Dependabot (.github/dependabot.yml) proposes updates after a 7-day cooldown.
 #   python3 -m venv ~/.venvs/gridfall-tools
 #   ~/.venvs/gridfall-tools/bin/pip install -r tools/requirements-dev.txt
-gdtoolkit==4.5.0
+gdtoolkit==4.8.0
 pre-commit==4.7.0
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 # test_decals.py reads the puddle PNGs (same pin as tools/requirements.txt).
 Pillow==12.2.0
 actionlint-py==1.7.12.25
